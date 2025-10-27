@@ -414,34 +414,34 @@ code {
 }
 
 .section-problem {
-  background: linear-gradient(to bottom, white, hsl(var(--primary) / 0.05));
+  background: linear-gradient(to bottom, #0a0a0a, #050505);
 }
 
 .section-solution {
-  background: white;
+  background: radial-gradient(ellipse at center, hsl(var(--primary) / 0.08) 0%, #050505 70%);
 }
 
 .section-benefits {
-  background: linear-gradient(to bottom, hsl(var(--secondary) / 0.08), white);
+  background: linear-gradient(to bottom, #050505, #0a0a0a);
 }
 
 .section-process {
-  background: hsl(var(--accent) / 0.05);
+  background: #0a0a0a;
 }
 
 .section-demo {
-  background: white;
+  background: radial-gradient(ellipse at center, hsl(var(--neon-secondary) / 0.08) 0%, #050505 70%);
 }
 
 .section-cta {
   background: linear-gradient(135deg, 
     hsl(var(--primary) / 0.15), 
-    hsl(var(--secondary) / 0.15), 
-    hsl(var(--accent) / 0.15));
+    hsl(var(--neon-secondary) / 0.15)),
+    #0a0a0a;
 }
 
 .section-contact {
-  background: white;
+  background: #050505;
 }
 
 .container {
