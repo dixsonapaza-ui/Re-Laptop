@@ -457,6 +457,8 @@ code {
   color: hsl(var(--primary));
   margin-bottom: 1rem;
   letter-spacing: -0.02em;
+  text-shadow: 0 0 20px hsl(var(--primary) / 0.6),
+               0 0 40px hsl(var(--primary) / 0.4);
 }
 
 .section-subtitle {
