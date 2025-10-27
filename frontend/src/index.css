@@ -196,10 +196,9 @@ code {
   align-items: center;
   justify-content: center;
   padding: 8rem 2rem 4rem;
-  background: linear-gradient(135deg, 
-    hsl(var(--primary) / 0.15) 0%, 
-    hsl(var(--secondary) / 0.15) 50%, 
-    hsl(var(--accent) / 0.15) 100%);
+  background: radial-gradient(ellipse at top, hsl(var(--primary) / 0.2) 0%, transparent 50%),
+              radial-gradient(ellipse at bottom, hsl(var(--primary) / 0.15) 0%, transparent 50%),
+              linear-gradient(to bottom, #0a0a0a, #050505);
   position: relative;
   overflow: hidden;
 }
@@ -211,9 +210,10 @@ code {
   right: -10%;
   width: 600px;
   height: 600px;
-  background: radial-gradient(circle, hsl(var(--secondary) / 0.3) 0%, transparent 70%);
+  background: radial-gradient(circle, hsl(var(--primary) / 0.3) 0%, transparent 70%);
   border-radius: 50%;
   animation: float 8s ease-in-out infinite;
+  filter: blur(40px);
 }
 
 .hero-section::after {
@@ -223,9 +223,10 @@ code {
   left: -5%;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, hsl(var(--accent) / 0.3) 0%, transparent 70%);
+  background: radial-gradient(circle, hsl(var(--neon-secondary) / 0.25) 0%, transparent 70%);
   border-radius: 50%;
   animation: float 10s ease-in-out infinite reverse;
+  filter: blur(40px);
 }
 
 @keyframes float {
