@@ -478,7 +478,8 @@ code {
 
 .hover-lift:hover {
   transform: translateY(-8px);
-  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 12px 24px hsl(var(--primary) / 0.3),
+              0 0 40px hsl(var(--primary) / 0.2);
 }
 
 .problem-grid,
@@ -498,23 +499,31 @@ code {
   border: 2px solid hsl(var(--border));
   border-radius: 1rem;
   overflow: hidden;
-  background: white;
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(10px);
   transition: all 0.3s ease;
+  box-shadow: 0 0 20px hsl(var(--primary) / 0.1);
 }
 
 .problem-card:hover {
   border-color: hsl(var(--primary));
-  box-shadow: 0 0 0 3px hsl(var(--primary) / 0.1);
+  box-shadow: 0 0 30px hsl(var(--primary) / 0.4),
+              0 0 60px hsl(var(--primary) / 0.2),
+              inset 0 0 30px hsl(var(--primary) / 0.05);
 }
 
 .solution-card:hover {
-  border-color: hsl(var(--secondary));
-  box-shadow: 0 0 0 3px hsl(var(--secondary) / 0.1);
+  border-color: hsl(var(--neon-secondary));
+  box-shadow: 0 0 30px hsl(var(--neon-secondary) / 0.4),
+              0 0 60px hsl(var(--neon-secondary) / 0.2),
+              inset 0 0 30px hsl(var(--neon-secondary) / 0.05);
 }
 
 .benefit-card:hover {
   border-color: hsl(var(--accent));
-  box-shadow: 0 0 0 3px hsl(var(--accent) / 0.1);
+  box-shadow: 0 0 30px hsl(var(--accent) / 0.4),
+              0 0 60px hsl(var(--accent) / 0.2),
+              inset 0 0 30px hsl(var(--accent) / 0.05);
 }
 
 .card-title-primary {
